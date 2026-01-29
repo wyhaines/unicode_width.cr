@@ -1,0 +1,11 @@
+name: unicode_width
+version: 1.0.0
+description: Unicode East Asian Width (UAX#11) implementation for Crystal - character and string display width calculation
+authors:
+  - Kirk Haines <wyhaines@gmail.com>
+crystal: ">= 1.15.0"
+license: Apache-2.0
+development_dependencies:
+  ameba:
+    github: crystal-ameba/ameba
+    version: ~> 1.6.4
